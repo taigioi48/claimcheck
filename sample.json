@@ -1,0 +1,75 @@
+[
+  {
+    "url": "https://github.com/example/tasks/issues/1",
+    "title": "Export a calendar as CSV",
+    "amount": 150,
+    "source": "Fictional example",
+    "state": "open",
+    "comments": 0,
+    "mine": false,
+    "assigned": false,
+    "claim": false,
+    "pr": null
+  },
+  {
+    "url": "https://github.com/example/tasks/issues/2",
+    "title": "Check a submitted patch",
+    "amount": 85,
+    "source": "Fictional example",
+    "state": "open",
+    "comments": 0,
+    "mine": true,
+    "assigned": false,
+    "claim": false,
+    "pr": null
+  },
+  {
+    "url": "https://github.com/example/tasks/issues/3",
+    "title": "Clean up an import wizard",
+    "amount": 120,
+    "source": "Fictional example",
+    "state": "open",
+    "comments": 0,
+    "mine": false,
+    "assigned": false,
+    "claim": false,
+    "pr": 34
+  },
+  {
+    "url": "https://github.com/example/tasks/issues/4",
+    "title": "Document the SDK",
+    "amount": 500,
+    "source": "Fictional example",
+    "state": "open",
+    "comments": 0,
+    "mine": false,
+    "assigned": false,
+    "claim": false,
+    "pr": null,
+    "cancel": true
+  },
+  {
+    "url": "https://github.com/example/tasks/issues/5",
+    "title": "Translate six error messages",
+    "amount": 75,
+    "source": "Fictional example",
+    "state": "open",
+    "comments": 1,
+    "mine": false,
+    "assigned": false,
+    "claim": false,
+    "pr": null
+  },
+  {
+    "url": "https://github.com/example/tasks/issues/6",
+    "title": "Fix the mobile layout",
+    "amount": 300,
+    "source": "Fictional example",
+    "state": "open",
+    "comments": 0,
+    "mine": false,
+    "assigned": false,
+    "claim": true,
+    "pr": null
+  }
+]
