@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClaimCheck • GitHub field notes</title><style>
+body{margin:5vh auto;background:#faf8f1;color:#142c32;max-width:850px;padding:0 5vw;font:16px/1.45 system-ui}
+h1{font: bold 46px Georgia;margin:.3em 0}h2{font-size:18px;margin:.6em 0;overflow-wrap:anywhere}a{color:#143b48;text-decoration-thickness:1px;text-underline-offset:4px}
+article{border-top:1px solid #bdc8c4;padding:18px 0}strong{float:right;font-size:23px;padding-left:15px}
+div,p,small{font-size:13px;color:#4b6161}b{color:#873a20;margin-right:8px}.s0,.s1{color:#006856}
+nav{display:flex;gap:1em;flex-wrap:wrap;background:#123941;color:white;padding:14px;margin:18px 0}
+button{background:transparent;border:1px solid #b1dcd9;color:white;padding:7px;cursor:pointer}button:hover,button[aria-pressed=true]{background:#d9fff2;color:#153d42}</style><main><small>OPEN SOURCE / PERSONAL AGENT &nbsp; · &nbsp; Demo • fictional examples</small><h1>ClaimCheck</h1>
+Scan for competition before writing code. Amounts are leads, never income. <nav><button data-state="">All</button><button type="button" data-state="Check first">1 Check first</button><button type="button" data-state="Watch">1 Watch</button><button type="button" data-state="Review">1 Review</button><button type="button" data-state="Skip">3 Skip</button></nav>
+0 checks failed or incomplete. No automatic claims. Verify live details before acting.
+<article data-state="Check first"><div><b class="s0">Check first</b> example/tasks · #1</div>
+        <strong>$150</strong><h2>Export a calendar as CSV</h2>
+        <p>Verify owner, funding, fee and eligibility · 0 comments · Fictional example</p></article><article data-state="Watch"><div><b class="s1">Watch</b> example/tasks · #2</div>
+        <strong>$85</strong><h2>Check a submitted patch</h2>
+        <p>Your account commented · 0 comments · Fictional example</p></article><article data-state="Review"><div><b class="s2">Review</b> example/tasks · #5</div>
+        <strong>$75</strong><h2>Translate six error messages</h2>
+        <p>Check discussion and funding · 1 comments · Fictional example</p></article><article data-state="Skip"><div><b class="s3">Skip</b> example/tasks · #4</div>
+        <strong>$500</strong><h2>Document the SDK</h2>
+        <p>Closed or funding unavailable · 0 comments · Fictional example</p></article><article data-state="Skip"><div><b class="s3">Skip</b> example/tasks · #6</div>
+        <strong>$300</strong><h2>Fix the mobile layout</h2>
+        <p>Assignment, claim or PR found · 0 comments · Fictional example</p></article><article data-state="Skip"><div><b class="s3">Skip</b> example/tasks · #3</div>
+        <strong>$120</strong><h2>Clean up an import wizard</h2>
+        <p>Assignment, claim or PR found · 0 comments · PR #34 · Fictional example</p></article></main><script>
+for(const b of document.querySelectorAll('button'))b.onclick=()=>{
+ for(const item of document.querySelectorAll('article'))item.hidden=!!b.dataset.state&&item.dataset.state!==b.dataset.state;
+ for(const x of document.querySelectorAll('button'))x.setAttribute('aria-pressed',String(x===b));
+};
+</script></html>
